@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+ENV/
+
+# Training artifacts
+checkpoints/
+runs/
+
+# Data (keep raw/processed out of git by default)
+data/raw/
+data/processed/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
